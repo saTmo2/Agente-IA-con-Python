@@ -1,0 +1,4 @@
+1- ABRIR LA TERMINAL DE VSC- CTRL + Ñ , EJECUTAR ESTO ..... python -m venv venv
+2- ENTRAR AL ENTERNO .... .\venv\scripts\activate
+3- INSTALAR REQUIREMENTS.TXT ..... pip install -r requirements.txt ..... O TAMBIEN USAR ESTE pip install langchain wikipedia langchain-community langchain-openai langchain-anthropic python-dotenv pydantic
+ 
