@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 langchain 
 wikipedia 
 langchain-community 
@@ -5,4 +6,13 @@ langchain-openai
 langchain-anthropic
 python-dotenv
 pydantic
+=======
+langchain 
+wikipedia 
+langchain-community 
+langchain-openai
+langchain-anthropic
+python-dotenv
+pydantic
+>>>>>>> 0433e99c4051e3a2b04060d5ceda132956a71a48
 duckduckgo-search
